@@ -1,0 +1,7 @@
+name: "unit-editor"
+displayName: "Unit Editor"
+author: "me"
+description: "Edit the stats, status effects and bullets of the unit you control."
+version: "1.4"
+minGameVersion: "154"
+hidden: true
